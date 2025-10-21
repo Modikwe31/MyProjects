@@ -1,0 +1,173 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    background-image: url(Bg.webp);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+/* Header Styles */
+h1 {
+    color: #5d3f8a; /* Deep Purple */
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Pricing Box Styles */
+.pricing-box {
+    background-color: #f2f0f8; /* Light purple/grey background */
+    padding: 15px 25px;
+    border-left: 5px solid #5d3f8a;
+    margin-bottom: 25px;
+    border-radius: 4px;
+}
+
+.pricing-box h2 {
+    color: #5d3f8a;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.pricing-box ul {
+    list-style-type: disc; /* Use discs for bullet points */
+    padding-left: 20px;
+    margin: 0;
+}
+
+.pricing-box li {
+    line-height: 1.8;
+    color: #333;
+}
+
+.price-free {
+    color: green;
+    font-weight: bold;
+}
+.price-youth {
+    color: #ff8c00; /* Darker Orange */
+    font-weight: bold;
+}
+.price-adult {
+    color: #cc0000; /* Darker Red */
+    font-weight: bold;
+}
+
+/* Form Styles */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+.button-group {
+    margin-top: 25px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    transition: background-color 0.2s;
+}
+
+#generateBtn {
+    background-color: #5d3f8a; /* Deep Purple */
+    color: white;
+}
+
+#generateBtn:hover {
+    background-color: #4a336f;
+}
+
+#resetBtn {
+    background-color: #999;
+    color: white;
+    /* Optional: Make reset button smaller or less prominent */
+    /* width: 50%; display: block; margin: 0 auto; */
+}
+
+#resetBtn:hover {
+    background-color: #777;
+}
+
+/* Error Message Style */
+.error-message {
+    color: #cc0000;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Ticket Output Styles */
+.ticket-output {
+    margin-top: 30px;
+    padding: 20px;
+    border: 2px dashed #5d3f8a;
+    border-radius: 8px;
+    background-color: #fffaf0; /* Light ticket background */
+}
+
+.ticket-output h2 {
+    text-align: center;
+    color: #5d3f8a;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.ticket-output p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.ticket-price-line {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #cc0000;
+}
+
+.ticket-info {
+    font-style: italic;
+    font-size: 0.9em;
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.hidden {
+    display: none;
+}

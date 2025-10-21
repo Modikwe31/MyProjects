@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Ticket Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Event Ticket Generator</h1>
+        <p>Enter details to calculate price and print ticket.</p>
+
+        <div class="pricing-box">
+            <h2>Pricing Structure:</h2>
+            <ul>
+                <li>Ages 1 to 13: <span class="price-free">Free (R0)</span></li>
+                <li>Ages 14 to 18: <span class="price-youth">R20</span></li>
+                <li>Ages 19 and above: <span class="price-adult">R25</span></li>
+            </ul>
+        </div>
+
+        <form id="ticketForm">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" required>
+
+            <label for="surname">Surname</label>
+            <input type="text" id="surname" name="surname" required>
+
+            <label for="age">Your Age (Years)</label>
+            <input type="number" id="age" name="age" min="1" required>
+            
+            <div class="button-group">
+                <button type="submit" id="generateBtn">Generate Ticket</button>
+                <button type="reset" id="resetBtn">Reset Form</button>
+            </div>
+            
+            <p id="error-message" class="error-message"></p>
+        </form>
+
+        <div id="ticket-output" class="ticket-output hidden">
+            <h2>🎉 Your Event Ticket 🎉</h2>
+            <p><strong>Name:</strong> <span id="ticket-name"></span></p>
+            <p><strong>Age:</strong> <span id="ticket-age"></span></p>
+            <p class="ticket-price-line"><strong>Price:</strong> <span id="ticket-price"></span></p>
+            <p class="ticket-info">Please present this digital ticket at the entrance.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
